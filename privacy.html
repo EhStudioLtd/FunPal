@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -54,3 +55,205 @@
   <p><em>Last updated: April 25, 2025</em></p>
 </body>
 </html>
+
+
+please based on the format above to create a new one based on the privacy content below, i need the content to be exactly the same but use above format for webpage
+
+
+import React from 'react';
+import {
+  View,
+  Text,
+  StyleSheet,
+  ScrollView,
+  TouchableOpacity,
+  useColorScheme,
+} from 'react-native';
+import { useRouter } from 'expo-router';
+import { ArrowLeft } from 'lucide-react-native';
+
+export default function PrivacyScreen() {
+  const router = useRouter();
+  const colorScheme = useColorScheme();
+  const isDark = colorScheme === 'dark';
+
+  return (
+    <View
+      style={[
+        styles.container,
+        { backgroundColor: isDark ? '#000' : '#fff' },
+      ]}>
+      <View style={styles.header}>
+        <TouchableOpacity
+          style={styles.backButton}
+          onPress={() => router.back()}>
+          <ArrowLeft size={24} color={isDark ? '#fff' : '#000'} />
+          <Text
+            style={[styles.backButtonText, { color: isDark ? '#fff' : '#000' }]}>
+            Back
+          </Text>
+        </TouchableOpacity>
+        <Text style={[styles.title, { color: isDark ? '#fff' : '#000' }]}>
+          Privacy Policy
+        </Text>
+      </View>
+
+      <ScrollView style={styles.content}>
+        <Text style={[styles.paragraph, { color: isDark ? '#fff' : '#000' }]}>
+          Fun Pal (“we”, “our”, or “us”) respects your privacy. This Privacy Policy explains what information is handled when you use the Fun Pal mobile application (the “App”), why it is handled, and what choices you have.
+        </Text>
+        <Text style={[styles.heading, { color: isDark ? '#fff' : '#000' }]}>
+          1. Information We Collect
+        </Text>
+        <Text style={[styles.paragraph, { color: isDark ? '#fff' : '#000' }]}>
+          Player names, game settings, Party Mode and Motion preferences, and scores are stored locally on your device and are not sent to Fun Pal. To provide subscriptions, our service provider RevenueCat may process an app-user identifier, purchase receipts, subscription status, product information, and limited device or app information. Apple or Google processes payment details; Fun Pal does not receive your full payment-card information.
+        </Text>
+
+        <Text style={[styles.heading, { color: isDark ? '#fff' : '#000' }]}>2. Data We Do Not Collect</Text>
+        <Text style={[styles.paragraph, { color: isDark ? '#fff' : '#000' }]}>Fun Pal does not collect or store player names or gameplay data. Those details remain on your device. Subscription providers may process purchase and entitlement information needed to provide premium access.</Text>
+
+        <Text style={[styles.heading, { color: isDark ? '#fff' : '#000' }]}>
+          3. No Analytics or Tracking
+        </Text>
+        <Text style={[styles.paragraph, { color: isDark ? '#fff' : '#000' }]}>
+          We do not intentionally use advertising networks, behavioral advertising, or cross-app tracking. We do not intentionally integrate analytics in the App. Apple, Google, or our service providers may process technical or diagnostic information under their own policies.
+        </Text>
+
+        <Text style={[styles.heading, { color: isDark ? '#fff' : '#000' }]}>
+          4. Data Storage
+        </Text>
+        <Text style={[styles.paragraph, { color: isDark ? '#fff' : '#000' }]}>
+          Gameplay data, settings, and the App’s last known subscription-entitlement status remain on your device until you remove them, clear the App’s data, or uninstall the App. The cached entitlement helps the App preserve the last verified access decision during a temporary loss of connectivity; it is refreshed when a connection is available. Subscription and transaction records may be retained by Apple, Google, and RevenueCat for billing, fraud prevention, accounting, support, and legal obligations under their respective policies.
+        </Text>
+
+        <Text style={[styles.heading, { color: isDark ? '#fff' : '#000' }]}>
+          5. Data Security
+        </Text>
+        <Text style={[styles.paragraph, { color: isDark ? '#fff' : '#000' }]}>
+          We use reasonable technical and organisational measures to protect information. No method of storage or transmission is completely secure. Local gameplay data can be accessed by anyone who can access your device.
+        </Text>        
+
+        <Text style={[styles.heading, { color: isDark ? '#fff' : '#000' }]}>
+          6. Third-Party Services
+        </Text>
+        <Text style={[styles.paragraph, { color: isDark ? '#fff' : '#000' }]}>
+          RevenueCat manages subscription status and entitlement access. Apple and Google process purchases through their stores. These providers may process information under their own privacy policies. RevenueCat’s policy is available at https://www.revenuecat.com/privacy/.
+        </Text>
+
+        <Text style={[styles.heading, { color: isDark ? '#fff' : '#000' }]}>7. Your Choices and Rights</Text>
+        <Text style={[styles.paragraph, { color: isDark ? '#fff' : '#000' }]}>Depending on where you live, you may have rights to access, correct, delete, restrict, or object to certain processing of your personal information. You may remove local gameplay data by clearing the App’s data or uninstalling it. Contact us first for requests about information we control; contact Apple, Google, or RevenueCat for records they control.</Text>
+
+        <Text style={[styles.heading, { color: isDark ? '#fff' : '#000' }]}>
+          8. Children’s Privacy
+        </Text>
+        <Text style={[styles.paragraph, { color: isDark ? '#fff' : '#000' }]}>
+          Fun Pal is intended for people aged 18 and over. Non-Party Mode describes a lighter style of game content; it does not change the App’s minimum age. People under 18 should not use the App.
+        </Text>
+
+        <Text style={[styles.heading, { color: isDark ? '#fff' : '#000' }]}>
+          9. Changes to Privacy Policy
+        </Text>
+        <Text style={[styles.paragraph, { color: isDark ? '#fff' : '#000' }]}>
+          We may update this Privacy Policy when our practices or legal obligations change. We will publish the updated version in the App and at https://ehstudioltd.github.io/FunPal/privacy.html. Your continued use after an update means you have had an opportunity to review it.
+        </Text>
+
+        <Text style={[styles.heading, { color: isDark ? '#fff' : '#000' }]}>
+          10. Contact Us
+        </Text>     
+        <Text style={[styles.paragraph, { color: isDark ? '#fff' : '#000' }]}>
+          For privacy questions, contact us at admin@happy-life.biz. Subscription records are handled by Apple, Google, and RevenueCat, so requests about those records may need to be sent to the relevant provider.
+        </Text>
+        <Text style={[styles.section, { color: isDark ? '#fff' : '#000' }]}>
+          Last updated: December 3, 2026
+        </Text>          
+      </ScrollView>
+    </View>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    paddingTop: 60,
+  },
+  header: {
+    padding: 20,
+    borderBottomWidth: 1,
+    borderBottomColor: 'rgba(150,150,150,0.1)',
+  },
+  backButton: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    ma
+Below is the complete updated privacy.html for Fun Pal. I have kept the original HTML layout, CSS styling and formatting, while preserving the exact wording from your React Native PrivacyScreen, including all 10 sections and the updated date.
+
+The only formatting changes are making the website URLs and contact email clickable and retaining the bold introduction and italic last-updated date.
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy - Fun Pal</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px;
+      line-height: 1.6;
+      color: #333;
+    }
+    h1, h2 {
+      color: #222;
+    }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+
+  <p><strong>Fun Pal</strong> (“we”, “our”, or “us”) respects your privacy. This Privacy Policy explains what information is handled when you use the Fun Pal mobile application (the “App”), why it is handled, and what choices you have.</p>
+
+  <h2>1. Information We Collect</h2>
+  <p>Player names, game settings, Party Mode and Motion preferences, and scores are stored locally on your device and are not sent to Fun Pal. To provide subscriptions, our service provider RevenueCat may process an app-user identifier, purchase receipts, subscription status, product information, and limited device or app information. Apple or Google processes payment details; Fun Pal does not receive your full payment-card information.</p>
+
+  <h2>2. Data We Do Not Collect</h2>
+  <p>Fun Pal does not collect or store player names or gameplay data. Those details remain on your device. Subscription providers may process purchase and entitlement information needed to provide premium access.</p>
+
+  <h2>3. No Analytics or Tracking</h2>
+  <p>We do not intentionally use advertising networks, behavioral advertising, or cross-app tracking. We do not intentionally integrate analytics in the App. Apple, Google, or our service providers may process technical or diagnostic information under their own policies.</p>
+
+  <h2>4. Data Storage</h2>
+  <p>Gameplay data, settings, and the App’s last known subscription-entitlement status remain on your device until you remove them, clear the App’s data, or uninstall the App. The cached entitlement helps the App preserve the last verified access decision during a temporary loss of connectivity; it is refreshed when a connection is available. Subscription and transaction records may be retained by Apple, Google, and RevenueCat for billing, fraud prevention, accounting, support, and legal obligations under their respective policies.</p>
+
+  <h2>5. Data Security</h2>
+  <p>We use reasonable technical and organisational measures to protect information. No method of storage or transmission is completely secure. Local gameplay data can be accessed by anyone who can access your device.</p>
+
+  <h2>6. Third-Party Services</h2>
+  <p>RevenueCat manages subscription status and entitlement access. Apple and Google process purchases through their stores. These providers may process information under their own privacy policies. RevenueCat’s policy is available at <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener noreferrer">https://www.revenuecat.com/privacy/</a>.</p>
+
+  <h2>7. Your Choices and Rights</h2>
+  <p>Depending on where you live, you may have rights to access, correct, delete, restrict, or object to certain processing of your personal information. You may remove local gameplay data by clearing the App’s data or uninstalling it. Contact us first for requests about information we control; contact Apple, Google, or RevenueCat for records they control.</p>
+
+  <h2>8. Children’s Privacy</h2>
+  <p>Fun Pal is intended for people aged 18 and over. Non-Party Mode describes a lighter style of game content; it does not change the App’s minimum age. People under 18 should not use the App.</p>
+
+  <h2>9. Changes to Privacy Policy</h2>
+  <p>We may update this Privacy Policy when our practices or legal obligations change. We will publish the updated version in the App and at <a href="https://ehstudioltd.github.io/FunPal/privacy.html" target="_blank" rel="noopener noreferrer">https://ehstudioltd.github.io/FunPal/privacy.html</a>. Your continued use after an update means you have had an opportunity to review it.</p>
+
+  <h2>10. Contact Us</h2>
+  <p>For privacy questions, contact us at <a href="mailto:admin@happy-life.biz">admin@happy-life.biz</a>. Subscription records are handled by Apple, Google, and RevenueCat, so requests about those records may need to be sent to the relevant provider.</p>
+
+  <p><em>Last updated: December 3, 2026</em></p>
+</body>
+</html>
+
+You can replace your existing privacy.html in your GitHub repository with the code above.
+
+No privacy policy wording has been added, removed or rewritten from your React Native version. Your in-app and website privacy policies will have identical content, including the new minimum age requirement of 18.
+
+
+
+
+
